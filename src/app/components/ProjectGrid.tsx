@@ -186,6 +186,8 @@ export default function ProjectGrid() {
                 gap: isNarrow ? 12 : 18,
                 padding: 16,
                 boxSizing: "border-box",
+                overflowY: isNarrow ? "auto" : "hidden",
+                overscrollBehavior: "contain",
               }}
             >
               <div
