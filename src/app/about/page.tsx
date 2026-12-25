@@ -83,10 +83,9 @@ export default function AboutPage() {
                 }}
               >
                 Hi! My name is Yathin, and I&apos;m a Mathematics–Computer Science
-                student at the University of California, San Diego. Currently, I&apos;m a Software Engineer 
-                Intern at Amazon on the One Medical team. This past summer,
-                I interned as a Software Engineer Intern at Microsoft on the
-                Azure Data Factory team.
+                student at the University of California, San Diego. I previously
+                interned as a Software Engineer at Microsoft on the Azure Data
+                Factory team and at Amazon on the One Medical team.
               </p>
               <p
                 style={{
@@ -98,7 +97,7 @@ export default function AboutPage() {
                 }}
               >
                 In my free time, I enjoy spending my time at the gym, where
-                I&apos;m currently running an Arnold split, and playing the bass guitar and drums.
+                I&apos;m currently running an Upper/Lower split, and playing the bass guitar and drums.
               </p>
             </div>
           </div>
